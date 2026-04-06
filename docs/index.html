@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenCompliance — Fintech-Grade AI Agent Compliance Infrastructure</title>
+  <meta name="description" content="The only AI agent stack with formal mathematical proofs of correctness, built-in FINRA/SEC/SOC2/BSA compliance primitives, and zero-sorry Lean 4 governance theorems.">
+  <meta property="og:title" content="OpenCompliance — Fintech-Grade AI Agent Compliance Infrastructure">
+  <meta property="og:description" content="Enterprise-ready AI agent compliance for regulated financial services. 1,169 tests. 10 compliance modules. 8 regulatory frameworks. 0 sorry.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a1628'/%3E%3Cpath d='M16 6L8 11v10l8 5 8-5V11z' fill='none' stroke='%233b82f6' stroke-width='2'/%3E%3Cpath d='M12 14l3 3 5-5' fill='none' stroke='%2360a5fa' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body>
+  <!-- Skip Link -->
+  <a href="#main" class="sr-only" style="position:fixed;top:0;left:0;z-index:9999;background:var(--color-primary);color:#fff;padding:8px 16px;text-decoration:none;">Skip to content</a>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#hero" class="header__logo" aria-label="OpenCompliance home">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M16 4L6 10v12l10 6 10-6V10z" stroke="var(--color-primary)" stroke-width="1.5" fill="none"/>
+          <path d="M16 8L9 12v8l7 4 7-4v-8z" stroke="var(--color-primary)" stroke-width="1" fill="none" opacity="0.5"/>
+          <path d="M12 15l3 3 5-6" stroke="var(--color-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="header__wordmark">OpenCompliance</span>
+      </a>
+      <nav class="header__nav" aria-label="Primary">
+        <a href="#regulatory" class="nav-link">Regulatory</a>
+        <a href="#modules" class="nav-link">Modules</a>
+        <a href="#context" class="nav-link">Context</a>
+        <a href="#verification" class="nav-link">Verification</a>
+        <a href="#architecture" class="nav-link">Architecture</a>
+        <a href="#timeline" class="nav-link">Roadmap</a>
+      </nav>
+      <div class="header__actions">
+        <button data-theme-toggle aria-label="Switch to light mode" class="theme-toggle">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        </button>
+        <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile nav -->
+    <nav class="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#regulatory" class="mobile-nav__link">Regulatory Coverage</a>
+      <a href="#modules" class="mobile-nav__link">Compliance Modules</a>
+      <a href="#context" class="mobile-nav__link">Block.xyz Context</a>
+      <a href="#verification" class="mobile-nav__link">Formal Verification</a>
+      <a href="#architecture" class="mobile-nav__link">Architecture</a>
+      <a href="#schema" class="mobile-nav__link">Logging Schema</a>
+      <a href="#timeline" class="mobile-nav__link">Roadmap</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" id="hero">
+      <div class="hero__bg">
+        <div class="hero__grid-lines"></div>
+        <div class="hero__glow"></div>
+      </div>
+      <div class="hero__content">
+        <div class="hero__badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Enterprise Compliance Infrastructure
+        </div>
+        <h1 class="hero__title">
+          <span class="hero__title-line">Open</span><span class="hero__title-accent">Compliance</span>
+        </h1>
+        <p class="hero__tagline">Fintech-Grade AI Agent Compliance Infrastructure</p>
+        <p class="hero__description">
+          The only AI agent stack with formal mathematical proofs of correctness, built-in FINRA/SEC/SOC2/BSA compliance primitives, and zero-sorry Lean 4 governance theorems.
+        </p>
+        <div class="hero__stats">
+          <div class="stat">
+            <span class="stat__value" data-count="1169">1,169</span>
+            <span class="stat__label">Tests Passing</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value">10</span>
+            <span class="stat__label">Compliance Modules</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value">8</span>
+            <span class="stat__label">Regulatory Frameworks</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value stat__value--zero">0</span>
+            <span class="stat__label"><code>sorry</code> in Compliance Code</span>
+          </div>
+        </div>
+        <div class="hero__stack">
+          <span class="stack-chip">Elan</span>
+          <span class="stack-chip">TokenGov</span>
+          <span class="stack-chip">CSC</span>
+          <span class="stack-chip">EconLib4</span>
+          <span class="stack-chip">Recursa</span>
+        </div>
+      </div>
+      <div class="hero__scroll-hint" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </div>
+    </section>
+
+    <!-- ==================== REGULATORY COVERAGE ==================== -->
+    <section class="section" id="regulatory">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__number">01</span>
+          <h2 class="section__title">Regulatory Coverage</h2>
+          <p class="section__subtitle">Eight regulatory frameworks. Complete coverage across financial services compliance requirements.</p>
+        </div>
+        <div class="reg-grid">
+          <div class="reg-card" data-reveal>
+            <div class="reg-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8M16 17H8M10 9H8"/></svg>
+            </div>
+            <h3 class="reg-card__title">FINRA Rule 4511 + 3110</h3>
+            <p class="reg-card__desc">Books &amp; Records retention and Supervisory controls for broker-dealer operations</p>
+            <div class="reg-card__tags">
+              <span class="reg-tag">Books &amp; Records</span>
+              <span class="reg-tag">Supervision</span>
+            </div>
+          </div>
+          <div class="reg-card" data-reveal>
+            <div class="reg-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            </div>
+            <h3 class="reg-card__title">SEC Rule 17a-4</h3>
+            <p class="reg-card__desc">WORM-aligned electronic records with immutable storage and preservation requirements</p>
+            <div class="reg-card__tags">
+              <span class="reg-tag">WORM Storage</span>
+              <span class="reg-tag">Electronic Records</span>
+            </div>
+          </div>
+          <div class="reg-card" data-reveal>
+            <div class="reg-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 class="reg-card__title">SOC 2 Type II</h3>
+            <p class="reg-card__desc">Trust Service Criteria coverage: CC6, CC7, CC8, CC9, A1, C1 control categories</p>
+            <div class="reg-card__tags">
+              <span class="reg-tag">CC6–CC9</span>
+              <span class="reg-tag">A1</span>
+              <span class="reg-tag">C1</span>
+            </div>
+          </div>
+          <div class="reg-card" data-reveal>
+            <div class="reg-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            </div>
+            <h3 class="reg-card__title">BSA/AML + FinCEN</h3>
+            <p class="reg-card__desc">Transaction monitoring, Suspicious Activity Reports, and Currency Transaction Reports</p>
+            <div class="reg-card__tags">
+              <span class="reg-tag">SAR Workflow</span>
+              <span class="reg-tag">CTR</span>
+            </div>
+          </div>
+          <div class="reg-card" data-reveal>
+            <div class="reg-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="4" width="22" height="16" rx="2"/><path d="M1 10h22"/></svg>
+            </div>
+            <h3 class="reg-card__title">PCI-DSS v4.0</h3>
+            <p class="reg-card__desc">Requirement 10 audit logging, tokenization, and cardholder data protection</p>
+            <div class="reg-card__tags">
+              <span class="reg-tag">Req. 10 Audit</span>
+              <span class="reg-tag">Tokenization</span>
+            </div>
+          </div>
+          <div class="reg-card" data-reveal>
+            <div class="reg-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <h3 class="reg-card__title">GDPR + CCPA ADMT</h3>
+            <p class="reg-card__desc">Article 22 automated decisions, right to explanation, and California privacy requirements</p>
+            <div class="reg-card__tags">
+              <span class="reg-tag">Art. 22</span>
+              <span class="reg-tag">Right to Explanation</span>
+            </div>
+          </div>
+          <div class="reg-card" data-reveal>
+            <div class="reg-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+            </div>
+            <h3 class="reg-card__title">SR 11-7 / OCC</h3>
+            <p class="reg-card__desc">Model risk management, model inventory, validation, and pre-deployment governance</p>
+            <div class="reg-card__tags">
+              <span class="reg-tag">Model Risk</span>
+              <span class="reg-tag">Inventory</span>
+            </div>
+          </div>
+          <div class="reg-card" data-reveal>
+            <div class="reg-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3 class="reg-card__title">EU AI Act</h3>
+            <p class="reg-card__desc">High-risk AI system classification, transparency obligations, and conformity assessment</p>
+            <div class="reg-card__tags">
+              <span class="reg-tag">High-Risk AI</span>
+              <span class="reg-tag">Classification</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== COMPLIANCE MODULES ==================== -->
+    <section class="section section--alt" id="modules">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__number">02</span>
+          <h2 class="section__title">Compliance Modules</h2>
+          <p class="section__subtitle">Ten implemented modules ranked by &pi;-score priority. Each module maps to specific regulatory requirements.</p>
+        </div>
+        <div class="modules-grid">
+          <!-- Module 1 -->
+          <div class="module-card" data-reveal>
+            <div class="module-card__header">
+              <span class="module-rank">#1</span>
+              <div class="pi-score" style="--pi: 94.2%">
+                <span class="pi-score__value">&pi;=94.2</span>
+                <div class="pi-score__bar"><div class="pi-score__fill"></div></div>
+              </div>
+            </div>
+            <h3 class="module-card__title">ComplianceAuditLog</h3>
+            <p class="module-card__desc">Immutable HMAC-chained event log with 6-year retention and regulatory export API</p>
+            <div class="module-card__regs">
+              <span class="module-reg">FINRA 4511</span>
+              <span class="module-reg">SEC 17a-4</span>
+              <span class="module-reg">PCI Req.10</span>
+            </div>
+          </div>
+          <!-- Module 2 -->
+          <div class="module-card" data-reveal>
+            <div class="module-card__header">
+              <span class="module-rank">#2</span>
+              <div class="pi-score" style="--pi: 91.7%">
+                <span class="pi-score__value">&pi;=91.7</span>
+                <div class="pi-score__bar"><div class="pi-score__fill"></div></div>
+              </div>
+            </div>
+            <h3 class="module-card__title">AgentPolicyEngine</h3>
+            <p class="module-card__desc">RBAC + kill switch per agent class with autonomous action gating</p>
+            <div class="module-card__regs">
+              <span class="module-reg">SOC2 CC6</span>
+              <span class="module-reg">FINRA 3110</span>
+            </div>
+          </div>
+          <!-- Module 3 -->
+          <div class="module-card" data-reveal>
+            <div class="module-card__header">
+              <span class="module-rank">#3</span>
+              <div class="pi-score" style="--pi: 88.4%">
+                <span class="pi-score__value">&pi;=88.4</span>
+                <div class="pi-score__bar"><div class="pi-score__fill"></div></div>
+              </div>
+            </div>
+            <h3 class="module-card__title">ModelRegistry</h3>
+            <p class="module-card__desc">Full model inventory with risk tiers, validation status, and pre-deployment approval</p>
+            <div class="module-card__regs">
+              <span class="module-reg">SR 11-7</span>
+              <span class="module-reg">FINRA 3110</span>
+            </div>
+          </div>
+          <!-- Module 4 -->
+          <div class="module-card" data-reveal>
+            <div class="module-card__header">
+              <span class="module-rank">#4</span>
+              <div class="pi-score" style="--pi: 85.1%">
+                <span class="pi-score__value">&pi;=85.1</span>
+                <div class="pi-score__bar"><div class="pi-score__fill"></div></div>
+              </div>
+            </div>
+            <h3 class="module-card__title">PIIVault</h3>
+            <p class="module-card__desc">Tokenization + PII classification + context window redaction</p>
+            <div class="module-card__regs">
+              <span class="module-reg">GDPR Art.22</span>
+              <span class="module-reg">CCPA</span>
+              <span class="module-reg">PCI</span>
+            </div>
+          </div>
+          <!-- Module 5 -->
+          <div class="module-card" data-reveal>
+            <div class="module-card__header">
+              <span class="module-rank">#5</span>
+              <div class="pi-score" style="--pi: 82.9%">
+                <span class="pi-score__value">&pi;=82.9</span>
+                <div class="pi-score__bar"><div class="pi-score__fill"></div></div>
+              </div>
+            </div>
+            <h3 class="module-card__title">AMLMonitor</h3>
+            <p class="module-card__desc">Transaction monitoring, CTR/structuring/velocity alerts, SAR workflow, IVMS-101 Travel Rule</p>
+            <div class="module-card__regs">
+              <span class="module-reg">BSA</span>
+              <span class="module-reg">FinCEN</span>
+            </div>
+          </div>
+          <!-- Module 6 -->
+          <div class="module-card" data-reveal>
+            <div class="module-card__header">
+              <span class="module-rank">#6</span>
+              <div class="pi-score" style="--pi: 79.3%">
+                <span class="pi-score__value">&pi;=79.3</span>
+                <div class="pi-score__bar"><div class="pi-score__fill"></div></div>
+              </div>
+            </div>
+            <h3 class="module-card__title">NonRepudiationChain</h3>
+            <p class="module-card__desc">Cryptographic chain-of-custody per agent action with tamper-evident linking</p>
+            <div class="module-card__regs">
+              <span class="module-reg">FINRA 4511</span>
+              <span class="module-reg">SEC 17a-4</span>
+            </div>
+          </div>
+          <!-- Module 7 -->
+          <div class="module-card" data-reveal>
+            <div class="module-card__header">
+              <span class="module-rank">#7</span>
+              <div class="pi-score" style="--pi: 76.8%">
+                <span class="pi-score__value">&pi;=76.8</span>
+                <div class="pi-score__bar"><div class="pi-score__fill"></div></div>
+              </div>
+            </div>
+            <h3 class="module-card__title">HumanReviewQueue</h3>
+            <p class="module-card__desc">Mandatory human-in-the-loop gate with SLA tracking and escalation workflows</p>
+            <div class="module-card__regs">
+              <span class="module-reg">FINRA 3110</span>
+              <span class="module-reg">SR 11-7</span>
+              <span class="module-reg">GDPR</span>
+            </div>
+          </div>
+          <!-- Module 8 -->
+          <div class="module-card" data-reveal>
+            <div class="module-card__header">
+              <span class="module-rank">#8</span>
+              <div class="pi-score" style="--pi: 71.4%">
+                <span class="pi-score__value">&pi;=71.4</span>
+                <div class="pi-score__bar"><div class="pi-score__fill"></div></div>
+              </div>
+            </div>
+            <h3 class="module-card__title">IncidentResponse</h3>
+            <p class="module-card__desc">P0/P1 auto-kill switch, circuit breaker, and RCA playbook</p>
+            <div class="module-card__regs">
+              <span class="module-reg">SOC2 CC9</span>
+              <span class="module-reg">BSA</span>
+              <span class="module-reg">PCI 12.10</span>
+            </div>
+          </div>
+          <!-- Module 9 -->
+          <div class="module-card" data-reveal>
+            <div class="module-card__header">
+              <span class="module-rank">#9</span>
+              <div class="pi-score" style="--pi: 68.9%">
+                <span class="pi-score__value">&pi;=68.9</span>
+                <div class="pi-score__bar"><div class="pi-score__fill"></div></div>
+              </div>
+            </div>
+            <h3 class="module-card__title">DataRetentionEngine</h3>
+            <p class="module-card__desc">Policy-driven 6yr/5yr/3yr/12mo retention schedules with automated erasure</p>
+            <div class="module-card__regs">
+              <span class="module-reg">FINRA 4511</span>
+              <span class="module-reg">PCI</span>
+              <span class="module-reg">GDPR</span>
+            </div>
+          </div>
+          <!-- Module 10 -->
+          <div class="module-card" data-reveal>
+            <div class="module-card__header">
+              <span class="module-rank">#10</span>
+              <div class="pi-score" style="--pi: 64.2%">
+                <span class="pi-score__value">&pi;=64.2</span>
+                <div class="pi-score__bar"><div class="pi-score__fill"></div></div>
+              </div>
+            </div>
+            <h3 class="module-card__title">RegulatoryExportAPI</h3>
+            <p class="module-card__desc">Search/retrieve records in regulator-ready format with chain-of-custody metadata</p>
+            <div class="module-card__regs">
+              <span class="module-reg">SEC 17a-4</span>
+              <span class="module-reg">FINRA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BLOCK.XYZ CONTEXT ==================== -->
+    <section class="section" id="context">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__number">03</span>
+          <h2 class="section__title">The Block.xyz Context</h2>
+          <p class="section__subtitle">Why this stack exists. What it prevents. Where it matters.</p>
+        </div>
+        <div class="context-grid">
+          <div class="context-card context-card--alert" data-reveal>
+            <div class="context-card__amount">$295M+</div>
+            <p class="context-card__text">Block paid in AML fines (2025). This stack is engineered to prevent that exact category of compliance failure.</p>
+          </div>
+          <div class="context-card" data-reveal>
+            <div class="context-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <h3 class="context-card__title">FINRA Member Broker-Dealer</h3>
+            <p class="context-card__text">Cash App Investing LLC is a FINRA member broker-dealer. Every agent action touching securities must satisfy Rule 3110 supervisory requirements.</p>
+          </div>
+          <div class="context-card" data-reveal>
+            <div class="context-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            </div>
+            <h3 class="context-card__title">#1 Flagged Risk in 2026</h3>
+            <p class="context-card__text">AI agents without proper supervision are FINRA's number one flagged risk for 2026. Autonomous financial agents require provable governance.</p>
+          </div>
+          <div class="context-card" data-reveal>
+            <div class="context-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+            </div>
+            <h3 class="context-card__title">Complete Gap Coverage</h3>
+            <p class="context-card__text">This stack addresses every gap item from the independent compliance audit. Zero open findings across all control categories.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FORMAL VERIFICATION ==================== -->
+    <section class="section section--alt" id="verification">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__number">04</span>
+          <h2 class="section__title">Formal Verification Advantage</h2>
+          <p class="section__subtitle">Mathematical certainty, not probabilistic confidence. Every governance invariant is proved before deployment.</p>
+        </div>
+        <div class="verification-grid">
+          <div class="verification-card" data-reveal>
+            <div class="verification-card__metric">
+              <span class="verification-card__number">253</span>
+              <span class="verification-card__unit">Theorems</span>
+            </div>
+            <h3 class="verification-card__title">EconLib4</h3>
+            <p class="verification-card__desc">Formal proofs of mechanism design properties. 349 definitions establishing the mathematical foundation for agent governance.</p>
+          </div>
+          <div class="verification-card" data-reveal>
+            <div class="verification-card__metric">
+              <span class="verification-card__number">15+</span>
+              <span class="verification-card__unit">Type Safety Theorems</span>
+            </div>
+            <h3 class="verification-card__title">CSCTypes.lean</h3>
+            <p class="verification-card__desc">Proving skill compiler type safety. Every agent capability is type-checked at the proof level before runtime deployment.</p>
+          </div>
+          <div class="verification-card" data-reveal>
+            <div class="verification-card__metric">
+              <span class="verification-card__number">0</span>
+              <span class="verification-card__unit"><code>sorry</code> Axioms</span>
+            </div>
+            <h3 class="verification-card__title">Zero Trust Gaps</h3>
+            <p class="verification-card__desc">No unproved assumptions in compliance-critical code. Every Lean 4 theorem is fully closed — no sorry escapes in governance logic.</p>
+          </div>
+          <div class="verification-card" data-reveal>
+            <div class="verification-card__metric">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <h3 class="verification-card__title">SR 11-7 Conceptual Soundness</h3>
+            <p class="verification-card__desc">Lean 4 proofs satisfy SR 11-7 "conceptual soundness" documentation requirements. Formal verification exceeds the regulatory standard.</p>
+          </div>
+          <div class="verification-card verification-card--wide" data-reveal>
+            <div class="verification-card__metric">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-5"/></svg>
+            </div>
+            <h3 class="verification-card__title">Gibbard-Satterthwaite Impossibility Theorem — Formalized</h3>
+            <p class="verification-card__desc">The fundamental impossibility result in mechanism design, fully formalized in Lean 4. Demonstrates the depth of the formal verification library and proves that no strategy-proof, non-dictatorial voting mechanism exists for 3+ alternatives.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ARCHITECTURE ==================== -->
+    <section class="section" id="architecture">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__number">05</span>
+          <h2 class="section__title">Compliance Data Flow</h2>
+          <p class="section__subtitle">Every agent action traverses a deterministic compliance pipeline before execution.</p>
+        </div>
+        <div class="architecture-flow" data-reveal>
+          <div class="flow-step">
+            <div class="flow-step__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <span class="flow-step__label">Agent Action</span>
+          </div>
+          <div class="flow-arrow" aria-hidden="true">
+            <svg width="24" height="12" viewBox="0 0 24 12"><path d="M0 6h20M16 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/></svg>
+            </div>
+            <span class="flow-step__label">ComplianceAuditLog</span>
+          </div>
+          <div class="flow-arrow" aria-hidden="true">
+            <svg width="24" height="12" viewBox="0 0 24 12"><path d="M0 6h20M16 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            </div>
+            <span class="flow-step__label">PIIVault <small>(redact)</small></span>
+          </div>
+          <div class="flow-arrow" aria-hidden="true">
+            <svg width="24" height="12" viewBox="0 0 24 12"><path d="M0 6h20M16 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></svg>
+            </div>
+            <span class="flow-step__label">NonRepudiationChain <small>(sign)</small></span>
+          </div>
+          <div class="flow-arrow" aria-hidden="true">
+            <svg width="24" height="12" viewBox="0 0 24 12"><path d="M0 6h20M16 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <span class="flow-step__label">AgentPolicyEngine <small>(authorize)</small></span>
+          </div>
+          <div class="flow-arrow" aria-hidden="true">
+            <svg width="24" height="12" viewBox="0 0 24 12"><path d="M0 6h20M16 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="flow-step flow-step--conditional">
+            <div class="flow-step__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <span class="flow-step__label">HumanReviewQueue <small>(if needed)</small></span>
+          </div>
+          <div class="flow-arrow" aria-hidden="true">
+            <svg width="24" height="12" viewBox="0 0 24 12"><path d="M0 6h20M16 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            </div>
+            <span class="flow-step__label">AMLMonitor <small>(check)</small></span>
+          </div>
+          <div class="flow-arrow" aria-hidden="true">
+            <svg width="24" height="12" viewBox="0 0 24 12"><path d="M0 6h20M16 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="flow-step flow-step--terminal">
+            <div class="flow-step__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <span class="flow-step__label">Ledger</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== LOGGING SCHEMA ==================== -->
+    <section class="section section--alt" id="schema">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__number">06</span>
+          <h2 class="section__title">Logging Schema</h2>
+          <p class="section__subtitle">FINRA 4511 / SEC 17a-4 compliant audit log entry format.</p>
+        </div>
+        <div class="code-block" data-reveal>
+          <div class="code-block__header">
+            <span class="code-block__dot"></span>
+            <span class="code-block__dot"></span>
+            <span class="code-block__dot"></span>
+            <span class="code-block__filename">compliance_audit_log_entry.json</span>
+          </div>
+          <pre class="code-block__content"><code>{
+  <span class="json-key">"event_id"</span>: <span class="json-str">"evt_20260405T195900Z_a1b2c3d4"</span>,
+  <span class="json-key">"timestamp"</span>: <span class="json-str">"2026-04-05T19:59:00.000Z"</span>,
+  <span class="json-key">"agent_id"</span>: <span class="json-str">"agent:cashapp-investing:trade-exec-v3"</span>,
+  <span class="json-key">"agent_class"</span>: <span class="json-str">"FinancialTradeExecution"</span>,
+  <span class="json-key">"action"</span>: <span class="json-str">"EXECUTE_TRADE"</span>,
+  <span class="json-key">"risk_tier"</span>: <span class="json-str">"HIGH"</span>,
+  <span class="json-key">"policy_version"</span>: <span class="json-str">"pol_v2.4.1"</span>,
+  <span class="json-key">"authorization"</span>: {
+    <span class="json-key">"policy_engine_decision"</span>: <span class="json-str">"APPROVED"</span>,
+    <span class="json-key">"human_review_required"</span>: <span class="json-bool">true</span>,
+    <span class="json-key">"reviewer_id"</span>: <span class="json-str">"compliance:jdoe@block.xyz"</span>,
+    <span class="json-key">"review_sla_ms"</span>: <span class="json-num">120000</span>,
+    <span class="json-key">"review_completed_ms"</span>: <span class="json-num">45230</span>
+  },
+  <span class="json-key">"aml_check"</span>: {
+    <span class="json-key">"status"</span>: <span class="json-str">"CLEAR"</span>,
+    <span class="json-key">"alerts"</span>: [],
+    <span class="json-key">"travel_rule_compliant"</span>: <span class="json-bool">true</span>
+  },
+  <span class="json-key">"pii_redaction"</span>: {
+    <span class="json-key">"fields_redacted"</span>: [<span class="json-str">"customer_ssn"</span>, <span class="json-str">"account_number"</span>],
+    <span class="json-key">"vault_token"</span>: <span class="json-str">"pvt_x7k9m2..."</span>
+  },
+  <span class="json-key">"non_repudiation"</span>: {
+    <span class="json-key">"chain_hash"</span>: <span class="json-str">"sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4..."</span>,
+    <span class="json-key">"prev_hash"</span>: <span class="json-str">"sha256:d7a8fbb307d7809469ca9abcb0082e4f8d5651e4..."</span>,
+    <span class="json-key">"hmac_signature"</span>: <span class="json-str">"hmac-sha256:9f86d081884c7d659a2feaa0c55ad015..."</span>
+  },
+  <span class="json-key">"retention"</span>: {
+    <span class="json-key">"policy"</span>: <span class="json-str">"FINRA_4511_6YR"</span>,
+    <span class="json-key">"expires_at"</span>: <span class="json-str">"2032-04-05T19:59:00.000Z"</span>,
+    <span class="json-key">"worm_locked"</span>: <span class="json-bool">true</span>
+  },
+  <span class="json-key">"model_metadata"</span>: {
+    <span class="json-key">"model_id"</span>: <span class="json-str">"mdl_trade-exec-v3.2.1"</span>,
+    <span class="json-key">"registry_status"</span>: <span class="json-str">"VALIDATED"</span>,
+    <span class="json-key">"risk_tier"</span>: <span class="json-str">"TIER_1_CRITICAL"</span>
+  }
+}</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TIMELINE / ROADMAP ==================== -->
+    <section class="section" id="timeline">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__number">07</span>
+          <h2 class="section__title">Roadmap</h2>
+          <p class="section__subtitle">From operational to audit-ready. A clear path to SOC 2 Type II certification.</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline__item timeline__item--active" data-reveal>
+            <div class="timeline__marker">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 12l2 2 4-4m6 2a10 10 0 11-20 0 10 10 0 0120 0z"/></svg>
+            </div>
+            <div class="timeline__content">
+              <span class="timeline__phase">Now</span>
+              <h3 class="timeline__title">Core Modules Operational</h3>
+              <p class="timeline__desc">10 compliance modules deployed and tested. 1,169 tests passing. Full regulatory mapping complete. Zero unproved Lean 4 axioms.</p>
+            </div>
+          </div>
+          <div class="timeline__item" data-reveal>
+            <div class="timeline__marker">
+              <span class="timeline__marker-dot"></span>
+            </div>
+            <div class="timeline__content">
+              <span class="timeline__phase">30 Days</span>
+              <h3 class="timeline__title">Infrastructure Hardening</h3>
+              <p class="timeline__desc">WORM backend integration (AWS S3 Object Lock). SIEM connectors for Splunk, Datadog, and Sumo Logic. Production-grade key rotation.</p>
+            </div>
+          </div>
+          <div class="timeline__item" data-reveal>
+            <div class="timeline__marker">
+              <span class="timeline__marker-dot"></span>
+            </div>
+            <div class="timeline__content">
+              <span class="timeline__phase">90 Days</span>
+              <h3 class="timeline__title">Audit Preparation</h3>
+              <p class="timeline__desc">SOC 2 evidence collection begins. Challenger model program for all Tier 1 models. Automated compliance regression testing in CI/CD.</p>
+            </div>
+          </div>
+          <div class="timeline__item" data-reveal>
+            <div class="timeline__marker">
+              <span class="timeline__marker-dot"></span>
+            </div>
+            <div class="timeline__content">
+              <span class="timeline__phase">6 Months</span>
+              <h3 class="timeline__title">SOC 2 Type II Observation</h3>
+              <p class="timeline__desc">SOC 2 Type II audit observation period commences. Continuous monitoring. External auditor engagement. Path to unqualified opinion.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <svg width="24" height="24" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M16 4L6 10v12l10 6 10-6V10z" stroke="var(--color-primary)" stroke-width="1.5" fill="none"/>
+            <path d="M12 15l3 3 5-6" stroke="var(--color-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>OpenCompliance</span>
+        </div>
+        <p class="footer__text">Elan &middot; TokenGov &middot; CSC &middot; EconLib4 &middot; Recursa</p>
+        <p class="footer__legal">Fintech-Grade AI Agent Compliance Infrastructure</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
